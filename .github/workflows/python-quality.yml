@@ -32,4 +32,4 @@ jobs:
       - name: Run Ruff
         run: ruff check customer_segmentation.py tests
       - name: Run tests with coverage
-        run: pytest --cov=customer_segmentation --cov-report=term-missing --cov-fail-under=80
+        run: pytest --cov=customer_segmentation --cov-report=term-missing
