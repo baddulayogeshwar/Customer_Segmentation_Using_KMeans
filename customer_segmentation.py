@@ -1,5 +1,8 @@
 """Reusable customer segmentation pipeline for the marketing campaign dataset."""
 
+# Import sorting is intentionally split by matplotlib backend initialization.
+# ruff: noqa: I001
+
 from __future__ import annotations
 
 import argparse
