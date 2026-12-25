@@ -8,6 +8,7 @@ from pathlib import Path
 
 import matplotlib
 
+
 matplotlib.use("Agg")  # Safe for headless runs and CI.
 
 import matplotlib.pyplot as plt
